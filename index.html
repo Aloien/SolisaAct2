@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Activity 2</title>  
+
+    <style>
+    body {
+      background-image: url('image/galaxy.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      margin: 0;
+    }
+    table {
+      margin: auto;
+      border-collapse: collapse;
+      border: 6px solid black;
+      background-color: rgb(26, 25, 25);
+    }
+    th {
+      text-align: center;
+      font-size: 40px;
+      color: #fff;
+      background-image: url('image/marvel.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 70px;
+    }
+    td {
+      border: 6px solid black;
+      padding: 0;
+      height: 220px;
+      width: 150px;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 10px;
+    }
+
+    img:hover {
+      filter: brightness(1.1)ntrast(1.2);
+      transform: scale(1.05);
+      transition: transform 0.2s, filter 0.2s;
+      cursor: pointer;
+    }
+
+    </style>
+
+</head>
+<body>
+  <div style="display: flex; justify-content: center; align-items: center; min-height: 100vh;">
+    <table border="1" cellpadding="1"cellspacing="10" style="background-color: rgb(26, 25, 25);">
+      <thead>
+        <tr>
+          <th
+            style="text-align: center; font-size: 40px; color: #fff; background-image: url('image/marvel.jpg'); background-size: cover; background-position: center;"
+            colspan="4" style="height: 100px;"
+          >
+            Marvels Movies
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+              <a href="https://www.imdb.com/title/tt4154796/" target="_blank" rel="noopener noreferrer">
+                <img src="image/endgame.jpg" alt="Endgame" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px;" />
+              </a>
+          </td>
+          <td>
+              <a href="https://www.imdb.com/title/tt4154756/" target="_blank" rel="noopener noreferrer">
+                <img src="image/infinitywar.jpg" alt="Infinity War" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px;" />
+              </a>
+          </td>
+          <td>
+              <a href="https://www.imdb.com/title/tt10872600/" target="_blank" rel="noopener noreferrer">
+                <img src="image/spiderman.jpg" alt="Spiderman" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px;" />
+              </a>
+          </td>
+          <td>
+              <a href="https://www.imdb.com/title/tt0848228/" target="_blank" rel="noopener noreferrer">
+                <img src="image/the avengers.jpg" alt="The Avengers" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px;" />
+              </a>
+          </td>
+        </tr>
+        <tr>
+          <td>
+              <a href="https://www.imdb.com/title/tt2015381/" target="_blank" rel="noopener noreferrer">
+                <img src="image/guardianofgalaxy.jpg" alt="Guardians" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px;" />
+              </a>
+          </td>
+          <td>
+              <a href="https://www.imdb.com/title/tt1843866/" target="_blank" rel="noopener noreferrer">
+                <img src="image/captainamerica.jpg" alt="Captain America" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px;" />
+              </a>
+          </td>
+          <td colspan="2" rowspan="2">
+              <a href="https://www.imdb.com/title/tt1825683/" target="_blank" rel="noopener noreferrer">
+                <img src="image/black panther.jpg"alt="Black Panther" style="width: 100%; height: 450px; object-fit: cover; display: block; border-radius: 10px;">
+              </a>
+          </td>
+        </tr>
+        <tr>
+          <td>
+              <a href="https://www.imdb.com/title/tt0800369/" target="_blank" rel="noopener noreferrer">
+                <img src="image/thor.jpg" alt="Thor" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px;" />
+              </a>
+          </td>
+          <td>
+              <a href="https://www.imdb.com/title/tt0371746/" target="_blank" rel="noopener noreferrer">
+                <img src="image/ironman.jpg" alt="Iron Man" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px;" />
+              </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
